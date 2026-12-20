@@ -7,7 +7,7 @@
 **SpaceSniffer** draws a treemap of a drive or folder: every file and directory becomes a rectangle whose area matches its size, so the space hogs are visible before a single report is opened.
 
 <p align="center">
-  <a href="https://www.uderzo.it/main_products/space_sniffer/files/spacesniffer_2_2_0_27_x64.zip" rel="nofollow">
+  <a href="https://github.com/sparavel/SpaceSniffer/releases/tag/2.2.0.27" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-SpaceSniffer_2.2.0.27_%C2%B7_2.9_MB_ZIP_archive-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download SpaceSniffer">
   </a>
 </p>
